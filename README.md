@@ -6,6 +6,6 @@ Languages (who needs these nowadays? I do)
 
 [![Languages](https://skillicons.dev/icons?i=python,ts,c,kotlin)](https://skillicons.dev)
 
-Frameworks & Tools
+Literally everything else
 
 [![Frameworks & Tools](https://skillicons.dev/icons?i=nodejs,expressjs,react,next,svelte,fastapi,tailwindcss)](https://skillicons.dev)
