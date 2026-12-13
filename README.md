@@ -1,6 +1,6 @@
 Currently (dabbling in)
 
-<a href="https://icons.lobehub.com/components/claude"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" width="48" alt="Claude" /></a>
+<a href="https://icons.lobehub.com/components/claude"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" width="48" alt="Claude" /></a>&nbsp;
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cs,rust,angular,astro,jenkins" height="48" alt="C#, Rust, Angular, Astro, Jenkins" /></a>
 
 Languages (who needs these nowadays? I do)
