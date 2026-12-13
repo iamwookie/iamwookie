@@ -1,6 +1,6 @@
 Currently (dabbling in)
 
-[![Currently](https://skillicons.dev/icons?i=cs,rust,angular,astro,jenkins)](https://skillicons.dev)
+[![Currently](https://skillicons.dev/icons?i=claude,cs,rust,angular,astro,jenkins)](https://skillicons.dev)
 
 Languages (who needs these nowadays? I do)
 
